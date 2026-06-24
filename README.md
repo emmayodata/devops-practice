@@ -1,1 +1,1 @@
-# devops-practice
+DevOps practice repo
